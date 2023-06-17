@@ -1,5 +1,5 @@
 # 參考並理解同學們的程式碼
-```html
+```py
 import matplotlib.pyplot as plt
 import numpy as np
 import random as rd 
